@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T06:48:47Z",
+  "actualizado": "2026-12-16T06:49:56Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -100,6 +100,19 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-15-curell-conferencia-despues-del-registro-accio-icab",
+      "despacho": "curell-sunol",
+      "tipo": "evento",
+      "titulo": "Conferencia «¿Qué hacemos después del registro? Claves para proteger tu marca o diseño y mantener la competitividad»",
+      "resumen": "El socio Emil Edissonov será ponente en esta conferencia organizada por ACCIÓ con el Ilustre Colegio de la Abogacía de Barcelona sobre la protección y gestión continuada de marcas y diseños tras su registro.",
+      "fecha": "2026-12-15",
+      "url": "https://curell.com/27-enero-2027-conferencia-que-hacemos-despues-del-registro-claves-para-proteger-tu-marca-o-diseno-y-mantener-la-competitividad/",
+      "categoria": "marcas",
+      "fecha_evento": "2027-01-27",
+      "ciudad": "Barcelona",
+      "anadido": "2026-12-16"
+    },
     {
       "id": "2026-12-08-elzaburu-solicitudes-marcas-2025-wipi",
       "despacho": "elzaburu",
