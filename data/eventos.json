@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T06:54:18Z",
+  "actualizado": "2026-12-17T06:49:56Z",
   "items": [
     {
       "id": "2026-09-28-oepm-pi-sector-alimentario",
@@ -444,6 +444,21 @@
       "categoria": "patentes",
       "gratuito": true,
       "anadido": "2026-11-05"
+    },
+    {
+      "id": "2027-02-03-feria-transferencia-transformaclm-2027",
+      "titulo": "III Feria de Transferencia de Conocimiento TransformaCLM 2027",
+      "descripcion": "Feria de transferencia de tecnología e innovación, con presencia de la OEPM, que reúne a empresas, universidades y centros de investigación y tecnológicos, con reuniones bilaterales para buscar colaboraciones. Taller de Espoletas, Campus de la Fábrica de Armas (UCLM).",
+      "fecha_inicio": "2027-02-03",
+      "fecha_fin": "2027-02-03",
+      "hora": "08:30-17:15",
+      "modalidad": "presencial",
+      "ciudad": "Toledo",
+      "organizador": "INNOCAM · UCLM · OEPM",
+      "url": "https://www.oepm.es/es/detalle-evento/03-2-2027-III-Feria-de-Transferencia-de-Conocimiento-TransformaCLM-2027/",
+      "categoria": "patentes",
+      "gratuito": null,
+      "anadido": "2026-12-17"
     }
   ]
 }
