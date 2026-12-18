@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T06:49:56Z",
+  "actualizado": "2026-12-18T06:51:08Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -100,6 +100,17 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-17-elzaburu-video-3d-reglamento-disenos",
+      "despacho": "elzaburu",
+      "tipo": "articulo",
+      "titulo": "Vídeo y 3D: los primeros pasos del nuevo reglamento de diseños industriales",
+      "resumen": "Desde el 1 de julio de 2026 los diseños de la UE pueden representarse con vídeo o modelos 3D. Elzaburu analiza el balance de la EUIPO de los tres primeros meses: de 25.591 diseños presentados, solo unos 140 usaron los nuevos formatos.",
+      "fecha": "2026-12-17",
+      "url": "https://elzaburu.com/actualidad/blog/video-3d-nuevo-reglamento-disenos-industriales/",
+      "categoria": "disenos",
+      "anadido": "2026-12-18"
+    },
     {
       "id": "2026-12-15-curell-conferencia-despues-del-registro-accio-icab",
       "despacho": "curell-sunol",
