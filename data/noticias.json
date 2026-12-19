@@ -1,6 +1,22 @@
 {
-  "actualizado": "2026-12-18T06:51:08Z",
+  "actualizado": "2026-12-19T07:02:30Z",
   "items": [
+    {
+      "etiquetas": [
+        "OEPM",
+        "Patentes",
+        "Directrices de examen"
+      ],
+      "destacado": false,
+      "id": "2026-12-18-oepm-directrices-examen-patentes-dic-2026",
+      "titulo": "La OEPM publica una nueva versión de las Directrices de Examen de Patentes (diciembre 2026)",
+      "resumen": "La OEPM ha publicado una versión actualizada, fechada en diciembre de 2026, de sus Directrices de Examen de Patentes, la referencia de los criterios que aplican los examinadores en la tramitación de solicitudes de patente nacionales.",
+      "fecha": "2026-12-18",
+      "fuente": "OEPM",
+      "url": "https://www.oepm.es/es/detalle-noticia/Nueva-version-de-Directrices-de-Examen-de-Patentes-diciembre-2026/",
+      "categoria": "patentes",
+      "anadido": "2026-12-19"
+    },
     {
       "etiquetas": [
         "OEPM",
@@ -18,6 +34,24 @@
       "url": "https://www.oepm.es/es/detalle-noticia/El-Centro-de-Formacion-de-la-AECID-en-Montevideo-acoge-la-primera-reunion-regional-sobre-gestion-estrategica-y-liderazgo-de-las-oficinas-de-propiedad-intelectual/",
       "categoria": "institucional",
       "anadido": "2026-12-18"
+    },
+    {
+      "etiquetas": [
+        "OEPM",
+        "MWC",
+        "Observancia",
+        "Juzgados mercantiles",
+        "Barcelona"
+      ],
+      "destacado": false,
+      "id": "2026-12-11-protocolo-actuacion-rapida-mwc-2027",
+      "titulo": "Protocolo de actuación rápida ante infracciones de propiedad industrial e intelectual durante el Mobile World Congress 2027",
+      "resumen": "La OEPM difunde el protocolo de guardia de los juzgados mercantiles de Barcelona y el Tribunal de Marcas de la UE para el MWC 2027 (Barcelona, 1-4 de marzo de 2027). Da tramitación preferente a diligencias preliminares y de comprobación de hechos sobre patentes, diseños, marcas y otros derechos vinculados a productos expuestos en la feria.",
+      "fecha": "2026-12-11",
+      "fuente": "OEPM",
+      "url": "https://www.oepm.es/es/detalle-noticia/Protocolo-de-actuacion-rapida-en-infracciones-relativas-a-la-Propiedad-Intelectual-e-Industrial-durante-el-Mobile-World-Congress-2027/",
+      "categoria": "litigios",
+      "anadido": "2026-12-19"
     },
     {
       "etiquetas": [
