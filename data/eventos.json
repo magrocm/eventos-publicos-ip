@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T06:49:56Z",
+  "actualizado": "2026-12-22T06:51:43Z",
   "items": [
     {
       "id": "2026-09-28-oepm-pi-sector-alimentario",
@@ -459,6 +459,21 @@
       "categoria": "patentes",
       "gratuito": null,
       "anadido": "2026-12-17"
+    },
+    {
+      "id": "2027-02-11-abg-ip-perspectives-comunitat-valenciana-ii",
+      "titulo": "IP Perspectives Comunitat Valenciana II",
+      "descripcion": "Seminario de ABG Intellectual Property sobre la situación de la PI en la Comunitat Valenciana, el momento de patentar resultados experimentales, la patentabilidad del software y estrategias de PI para participar en ferias sin comprometer la protección.",
+      "fecha_inicio": "2027-02-11",
+      "fecha_fin": "2027-02-11",
+      "hora": null,
+      "modalidad": "presencial",
+      "ciudad": "Valencia",
+      "organizador": "ABG Intellectual Property",
+      "url": "https://www.oepm.es/es/detalle-evento/11-2-2027-IP-Perspectives-Comunitat-Valenciana-II/",
+      "categoria": "patentes",
+      "gratuito": null,
+      "anadido": "2026-12-22"
     }
   ]
 }
