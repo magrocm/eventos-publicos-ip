@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T06:51:43Z",
+  "actualizado": "2026-12-23T06:49:55Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -100,6 +100,17 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-22-elzaburu-wipi-patentes-2025",
+      "despacho": "elzaburu",
+      "tipo": "articulo",
+      "titulo": "Récord mundial de solicitudes de patentes en 2025: Asia y las tecnologías verdes marcan la tendencia",
+      "resumen": "Según el informe World Intellectual Property Indicators 2026 de la OMPI, en 2025 se presentaron 3.948.900 solicitudes de patente (+6 %, el mayor alza desde 2016), con Asia concentrando el 71,2 %. El 26 % de las solicitudes publicadas de origen español en 2024 eran de tecnologías verdes (media mundial 17,7 %), segunda posición tras Dinamarca.",
+      "fecha": "2026-12-22",
+      "url": "https://elzaburu.com/actualidad/blog/record-mundial-de-solicitudes-de-patentes-en-2025-asia-y-las-tecnologias-verdes-marcan-la-tendencia/",
+      "categoria": "patentes",
+      "anadido": "2026-12-23"
+    },
     {
       "id": "2026-12-21-pons-ip-ccp-unitario",
       "despacho": "pons-ip",
