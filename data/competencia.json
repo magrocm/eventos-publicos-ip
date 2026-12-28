@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T06:50:18Z",
+  "actualizado": "2026-12-28T06:52:33Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -123,6 +123,17 @@
       "anadido": "2026-12-23"
     },
     {
+      "id": "2026-12-21-abg-nueva-ley-marcas-china-2027",
+      "despacho": "abg-ip",
+      "tipo": "articulo",
+      "titulo": "La nueva Ley de Marcas de China: cambios clave para las empresas en 2027",
+      "resumen": "La reforma, adoptada el 26 de junio de 2026 y en vigor el 1 de enero de 2027, refuerza el control de marcas no usadas, limita solicitudes abusivas y acorta el plazo de oposición; la CNIPA publicó el 28 de septiembre borradores de medidas transitorias y nuevas directrices de examen.",
+      "fecha": "2026-12-21",
+      "url": "https://abg-ip.com/china-trademark-law-changes-2027/",
+      "categoria": "marcas",
+      "anadido": "2026-12-28"
+    },
+    {
       "id": "2026-12-21-pons-ip-ccp-unitario",
       "despacho": "pons-ip",
       "tipo": "articulo",
@@ -222,6 +233,18 @@
       "anadido": "2026-12-02"
     },
     {
+      "id": "2026-11-30-abg-top-ex-company-2026",
+      "despacho": "abg-ip",
+      "tipo": "reconocimiento",
+      "titulo": "ABG recibe la certificación Top EX Company 2026 por su experiencia de empleado",
+      "resumen": "La consultora de RR. HH. Intrama certifica a ABG entre 20 organizaciones en España por sus prácticas de experiencia de empleado y desarrollo profesional.",
+      "fecha": "2026-11-30",
+      "url": "https://abg-ip.com/abg-recognised-for-its-commitment-to-employee-experience-and-professional-development/",
+      "relevante": false,
+      "motivo_no_comparable": "certificación de recursos humanos, no de práctica de PI",
+      "anadido": "2026-12-28"
+    },
+    {
       "id": "2026-11-28-clarke-modet-jornada-pi-evaluacion-proyectos",
       "despacho": "clarke-modet",
       "tipo": "evento",
@@ -300,6 +323,27 @@
       "anadido": "2026-11-25"
     },
     {
+      "id": "2026-11-23-abg-sofia-pettersson-comite-litigios-epi",
+      "despacho": "abg-ip",
+      "tipo": "corporativo",
+      "titulo": "Sofia Pettersson (ABG) se incorpora al Comité de Litigios del EPI",
+      "resumen": "La socia de ABG en Barcelona será miembro titular por España del Comité de Litigios del Instituto de Agentes ante la OEP durante tres años, centrado en litigación de patentes europeas y unitarias ante tribunales nacionales y el TUP.",
+      "fecha": "2026-11-23",
+      "url": "https://abg-ip.com/our-partner-sofia-pettersson-joins-the-epi-litigation-committee/",
+      "anadido": "2026-12-28"
+    },
+    {
+      "id": "2026-11-20-abg-argentina-pct",
+      "despacho": "abg-ip",
+      "tipo": "articulo",
+      "titulo": "Argentina aprueba su adhesión al PCT",
+      "resumen": "El Senado argentino aprobó la adhesión al Tratado de Cooperación en materia de Patentes; el PCT entrará en vigor tres meses después del depósito ante la OMPI y permitirá diferir la entrada en fase nacional hasta 30 meses desde la prioridad.",
+      "fecha": "2026-11-20",
+      "url": "https://abg-ip.com/patenting-in-argentina-pct/",
+      "categoria": "patentes",
+      "anadido": "2026-12-28"
+    },
+    {
       "id": "2026-11-20-pons-ip-forum-europeo-ia-alicante",
       "despacho": "pons-ip",
       "tipo": "evento",
@@ -310,6 +354,19 @@
       "fecha_evento": "2026-11-19",
       "ciudad": "Alicante",
       "anadido": "2026-11-21"
+    },
+    {
+      "id": "2026-11-19-abg-ip-perspectives-comunitat-valenciana-ii",
+      "despacho": "abg-ip",
+      "tipo": "evento",
+      "titulo": "IP Perspectives Comunitat Valenciana II",
+      "resumen": "Segunda edición en Valencia del seminario propio de ABG sobre patentes, diseños y estrategia de PI en proyectos científicos y tecnológicos, tras el lleno de la primera edición.",
+      "fecha": "2026-11-19",
+      "url": "https://abg-ip.com/events/ip-perspectives-comunitat-valenciana-in-spanish-11-february-2027-face-to-face-valencia/",
+      "fecha_evento": "2027-02-11",
+      "ciudad": "Valencia",
+      "organiza": true,
+      "anadido": "2026-12-28"
     },
     {
       "id": "2026-11-19-elzaburu-toblerone-marca-forma-euipo",
@@ -343,6 +400,16 @@
       "url": "https://ponsip.com/ip-news/actualidad/pons-ip-situa-la-propiedad-industrial-y-la-transferencia-de-conocimiento-en-el-centro-del-desarrollo-cuantico-de-espana/",
       "categoria": "patentes",
       "anadido": "2026-11-13"
+    },
+    {
+      "id": "2026-11-06-abg-iam-global-leaders-2027",
+      "despacho": "abg-ip",
+      "tipo": "reconocimiento",
+      "titulo": "Juan Arias y Fernando Prieto, en IAM Global Leaders 2027",
+      "resumen": "Los socios de ABG vuelven a figurar en IAM Global Leaders 2027, que distingue a profesionales por su capacidad de generar valor en la protección y gestión de la innovación.",
+      "fecha": "2026-11-06",
+      "url": "https://abg-ip.com/juan-arias-fernando-prieto-iam-global-leaders-2027/",
+      "anadido": "2026-12-28"
     },
     {
       "id": "2026-11-05-elzaburu-tjue-ingresos-entidades-gestion",
