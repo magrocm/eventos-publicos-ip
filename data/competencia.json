@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T06:52:33Z",
+  "actualizado": "2027-01-01T06:53:45Z",
   "despachos": [
     {
       "id": "pons-ip",
@@ -100,6 +100,17 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-31-elzaburu-voz-como-marca-ia-deepfakes",
+      "despacho": "elzaburu",
+      "tipo": "articulo",
+      "titulo": "¿Se puede registrar una voz como marca? Protección legal frente a la IA y los deepfakes",
+      "resumen": "Paloma Querol (Elzaburu) analiza el registro de voces como marcas sonoras tras las tres solicitudes presentadas en Italia en 2026 (entre ellas la de la presidenta del Gobierno italiano): el marco europeo ya lo permite desde 2017, pero faltan casos sobre distintividad, confusión y voces recreadas con IA; las consultas de intérpretes y agencias han crecido este año.",
+      "fecha": "2026-12-31",
+      "url": "https://elzaburu.com/actualidad/blog/registrar-voz-marca-proteccion-inteligencia-artificial-deepfakes/",
+      "categoria": "marcas",
+      "anadido": "2027-01-01"
+    },
     {
       "id": "2026-12-24-elzaburu-novedades-marcas-extranjero-qatar-tanzania-timor",
       "despacho": "elzaburu",
